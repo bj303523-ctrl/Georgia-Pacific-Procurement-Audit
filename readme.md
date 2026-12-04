@@ -8,7 +8,7 @@ An automated procurement compliance, invoice auditing, and vendor dispute-genera
 
 ## Procurement Report
 
-[**Launch Live Interactive Portal →**](https://bj303523-ctrl.github.io/Georgia-Pacific-Procurement-Audit/georgia_pacific_procurement_audit/outputs/00_GP_Procurement_Report_Hub.html](https://bj303523-ctrl.github.io/Georgia-Pacific-Procurement-Audit/georgia_pacific_procurement_audit/outputs/00_GP_Procurement_Report_Hub.html)
+[**Launch Live Interactive Portal →**]()
 ## Project Overview
 
 This project is a Python-based procurement audit and contract compliance engine built around Georgia-Pacific's forestry, timber, and mill supply chain operations. It cross-references incoming vendor invoices against master contract terms, diesel fuel surcharge matrices, moisture content thresholds, and public facility network data to detect financial leakage and automate vendor dispute resolution.

@@ -6,7 +6,7 @@ An automated procurement compliance, invoice auditing, and vendor dispute-genera
 
 ## Procurement Report
 
-[**Launch Live Procurement Report →**](link)
+[**Launch Live Interactive Portal →**](https://bj303523-ctrl.github.io/Georgia-Pacific-Procurement-Audit/georgia_pacific_procurement_audit/outputs/00_GP_Procurement_Report_Hub.html)
 
 ## Project Overview
 

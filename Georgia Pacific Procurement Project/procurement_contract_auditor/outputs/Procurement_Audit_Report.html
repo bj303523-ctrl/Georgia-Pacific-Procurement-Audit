@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Procurement Audit Report</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; color: #1f2933; background: #f5f7fa; }
+    header { background: #0f3d3e; color: white; padding: 30px 38px; }
+    main { max-width: 1120px; margin: 0 auto; padding: 28px 36px; }
+    h1 { margin: 0 0 6px; }
+    h2 { margin: 28px 0 12px; }
+    .subtle { color: #d8eeee; margin: 0; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; }
+    .card { background: white; border: 1px solid #d9e2ec; border-radius: 8px; padding: 16px; }
+    .metric { font-size: 28px; font-weight: 700; }
+    table { width: 100%; border-collapse: collapse; background: white; border: 1px solid #d9e2ec; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #edf2f7; vertical-align: top; }
+    th { background: #eef4f8; font-size: 13px; text-transform: uppercase; letter-spacing: .04em; }
+    a { color: #05603a; font-weight: 700; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Procurement Audit Report</h1>
+    <p class="subtle">Contract compliance, invoice leakage detection, and dispute automation output.</p>
+  </header>
+  <main>
+    <section class="grid">
+      <div class="card"><div class="metric">7</div><div>Total Findings</div></div>
+      <div class="card"><div class="metric">$50,316</div><div>Estimated Recoverable Overcharge</div></div>
+      <div class="card"><div class="metric">3</div><div>Critical Findings</div></div>
+    </section>
+
+    <h2>Table of Contents</h2>
+    <div class="card">
+      <p><a href="Findings.csv">Findings.csv</a></p>
+      <p><a href="Executive_Summary.md">Executive_Summary.md</a></p>
+      <p><a href="Dispute_Email_Drafts.md">Dispute_Email_Drafts.md</a></p>
+    </div>
+
+    <h2>Findings Summary</h2>
+    <table>
+      <thead><tr><th>Severity</th><th>Issue</th><th>Supplier</th><th>Invoice</th><th>Estimated Overcharge</th><th>Recommended Action</th></tr></thead>
+      <tbody><tr><td>Critical</td><td>Contract Rate Overcharge</td><td>Atlas Freight Partners</td><td>INV-9002</td><td>$1,056.00</td><td>Request supplier credit memo for rate variance before payment release.</td></tr><tr><td>Critical</td><td>Contract Rate Overcharge</td><td>Northstar Raw Materials</td><td>INV-9102</td><td>$6,300.00</td><td>Request supplier credit memo for rate variance before payment release.</td></tr><tr><td>Critical</td><td>Duplicate Billing</td><td>Northstar Raw Materials</td><td>INV-9102</td><td>$31,500.00</td><td>Block duplicate payment and request supplier confirmation or credit memo.</td></tr><tr><td>High</td><td>Contract Rate Overcharge</td><td>Precision Packaging Co.</td><td>INV-9202</td><td>$1,710.00</td><td>Request supplier credit memo for rate variance before payment release.</td></tr><tr><td>High</td><td>Missing Contract</td><td>Uncontracted Lab Services</td><td>INV-9501</td><td>$9,000.00</td><td>Hold payment and request contract validation before approval.</td></tr><tr><td>Medium</td><td>Currency Mismatch</td><td>Global Components Ltd.</td><td>INV-9302</td><td>$0.00</td><td>Request corrected invoice in contracted currency before approval.</td></tr><tr><td>Medium</td><td>Unauthorized Freight Charge</td><td>Northstar Raw Materials</td><td>INV-9103</td><td>$750.00</td><td>Request removal or credit for unauthorized freight charge.</td></tr></tbody>
+    </table>
+
+    <h2>Dispute Email Drafts</h2>
+    <div class="card"><ul><li><a href='dispute_emails/INV-9002_Contract_Rate_Overcharge.md'>INV-9002 - Contract Rate Overcharge</a></li><li><a href='dispute_emails/INV-9102_Contract_Rate_Overcharge.md'>INV-9102 - Contract Rate Overcharge</a></li><li><a href='dispute_emails/INV-9102_Duplicate_Billing.md'>INV-9102 - Duplicate Billing</a></li><li><a href='dispute_emails/INV-9202_Contract_Rate_Overcharge.md'>INV-9202 - Contract Rate Overcharge</a></li><li><a href='dispute_emails/INV-9501_Missing_Contract.md'>INV-9501 - Missing Contract</a></li><li><a href='dispute_emails/INV-9302_Currency_Mismatch.md'>INV-9302 - Currency Mismatch</a></li><li><a href='dispute_emails/INV-9103_Unauthorized_Freight_Charge.md'>INV-9103 - Unauthorized Freight Charge</a></li></ul></div>
+  </main>
+</body>
+</html>

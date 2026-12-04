@@ -1,0 +1,6 @@
+contract_id,supplier_id,supplier_name,item_code,description,pricing_type,contract_rate,base_rate,dry_weight_rate,index_name,index_multiplier,uom,environmental_surcharge_cap,max_moisture_percent,fsc_matrix_name,currency,effective_start,effective_end,payment_terms
+GP-MSA-2026-CHEM-001,SUP-TIMBER-210,Southeast Timber Procurement Co.,SYP-PULPWOOD-GT,Southern Yellow Pine Pulpwood,moisture_adjusted,,,38.0,,,green_ton,,50.0,,USD,2026-01-01,2028-12-31,Net 45
+GP-MSA-2026-CHEM-001,SUP-CHEM-410,Southern Industrial Chemicals,CAUSTIC-SODA-DT,Sodium Hydroxide (Caustic Soda),index_pegged,,45.0,,MOCK_ARGUS_CAUSTIC_SODA_DT,1.0,dry_ton,4.0,,,USD,2026-01-01,2028-12-31,Net 45
+GP-MSA-2026-CHEM-001,SUP-BLEACH-640,Atlantic Bleaching Chemicals,SODIUM-CHLORATE-DT,Sodium Chlorate,index_pegged,,60.0,,MOCK_ARGUS_SODIUM_CHLORATE_DT,1.0,dry_ton,5.5,,,USD,2026-01-01,2028-12-31,Net 45
+GP-MSA-2026-CHEM-001,SUP-FIBER-330,Southeast Recovered Fiber Partners,OCC-RECYCLED-TON,Recycled Corrugated Containers (OCC),index_pegged,,12.0,,MOCK_RISI_OCC_TON,1.0,ton,2.0,,,USD,2026-01-01,2028-12-31,Net 45
+GP-MSA-2026-CHEM-001,SUP-FREIGHT-520,Southeast Industrial Freight,FRT-GP-LANE,Contracted Southeast Freight Lane,diesel_fsc,,2.05,,,,mile,,,DOE On-Highway Diesel FSC Matrix,USD,2026-01-01,2028-12-31,Net 45

@@ -1,2 +1,0 @@
-"""Procurement invoice audit package."""
-

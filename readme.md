@@ -1,8 +1,10 @@
+
 # Georgia-Pacific Procurement & Contract Audit Engine
 
-**Python | Procurement Analytics | Contract Compliance | Automated Dispute Resolution**
-
 An automated procurement compliance, invoice auditing, and vendor dispute-generation prototype evaluating contract adherence, financial leakage, and billing anomalies across a simulated forestry and manufacturing supply network.
+
+
+<img width="1440" height="722" alt="Screenshot 2026-12-04 at 3 31 04 PM" src="https://github.com/user-attachments/assets/e1ff35b0-5c31-442d-9784-21b67201cb32" />
 
 ## Procurement Report
 

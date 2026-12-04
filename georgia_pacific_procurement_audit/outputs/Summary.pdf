@@ -1,0 +1,69 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 3530 >>
+stream
+0.090 0.255 0.184 rg 0 676 612 116 re f
+1.000 1.000 1.000 rg BT /F2 20 Tf 42 748 Td (Georgia-Pacific Procurement Report) Tj ET
+1.000 1.000 1.000 rg BT /F1 10 Tf 42 724 Td (Consulting-style prototype for contract compliance, supplier leakage recovery, and dispute automation.) Tj ET
+1.000 1.000 1.000 rg BT /F2 10 Tf 42 694 Td (Invoice Rows Audited: 51 | Findings Detected: 10 | Recoverable Leakage: $140,436.75 | Executive Threshold: $25,000.00) Tj ET
+0.122 0.161 0.200 rg BT /F2 12 Tf 42 640 Td (Case Context) Tj ET
+0.090 0.255 0.184 rg 42 635 128 1 re f
+0.122 0.161 0.200 rg BT /F1 9 Tf 54 622 Td (- GP-style mill operations rely on high-volume fiber, chemical, recovered fiber, and freight) Tj ET
+0.122 0.161 0.200 rg BT /F1 9 Tf 54 608 Td (- procurement. These categories often use index formulas, diesel surcharge matrices, and) Tj ET
+0.122 0.161 0.200 rg BT /F1 9 Tf 54 594 Td (- moisture-adjusted billing terms.) Tj ET
+0.122 0.161 0.200 rg BT /F1 9 Tf 54 580 Td (- The case asks how procurement can identify overbilling quickly, quantify recoverable value,) Tj ET
+0.122 0.161 0.200 rg BT /F1 9 Tf 54 566 Td (- and generate supplier-ready dispute documentation.) Tj ET
+0.122 0.161 0.200 rg BT /F2 12 Tf 42 538 Td (Diagnostic Findings) Tj ET
+0.090 0.255 0.184 rg 42 533 128 1 re f
+0.122 0.161 0.200 rg BT /F1 9 Tf 54 520 Td (- Top supplier exposure: Southeast Timber Procurement Co. at $63,745.00.) Tj ET
+0.122 0.161 0.200 rg BT /F1 9 Tf 54 506 Td (- Top commodity exposure: Southern Yellow Pine Pulpwood at $63,745.00.) Tj ET
+0.122 0.161 0.200 rg BT /F1 9 Tf 54 492 Td (- Top issue type: Contract Rate Violation at $64,020.00.) Tj ET
+0.122 0.161 0.200 rg BT /F1 9 Tf 54 478 Td (- Largest single finding: GP-INV-1048 - Moisture Content Billing Violation for $37,620.00.) Tj ET
+0.122 0.161 0.200 rg BT /F2 12 Tf 42 450 Td (Recommended Actions) Tj ET
+0.090 0.255 0.184 rg 42 445 128 1 re f
+0.122 0.161 0.200 rg BT /F1 9 Tf 54 432 Td (- Recover confirmed leakage from suppliers above the 30-day escalation threshold.) Tj ET
+0.122 0.161 0.200 rg BT /F1 9 Tf 54 418 Td (- Convert index, diesel FSC, moisture, and duplicate checks into pre-payment controls.) Tj ET
+0.122 0.161 0.200 rg BT /F1 9 Tf 54 404 Td (- Require index week, diesel price band, and moisture documentation on supplier invoices.) Tj ET
+0.122 0.161 0.200 rg BT /F1 9 Tf 54 390 Td (- Use generative drafting only after deterministic audit math proves the exception.) Tj ET
+0.122 0.161 0.200 rg BT /F2 12 Tf 42 362 Td (30-60-90 Day Roadmap) Tj ET
+0.090 0.255 0.184 rg 42 357 128 1 re f
+0.122 0.161 0.200 rg BT /F1 9 Tf 54 344 Td (- First 30 days: validate formulas, map invoice fields, run recent-history audit, and recover) Tj ET
+0.122 0.161 0.200 rg BT /F1 9 Tf 54 330 Td (- confirmed leakage.) Tj ET
+0.122 0.161 0.200 rg BT /F1 9 Tf 54 316 Td (- Days 31-60: add pre-payment exception workflows and supplier leakage scorecards.) Tj ET
+0.122 0.161 0.200 rg BT /F1 9 Tf 54 302 Td (- Days 61-90: integrate with ERP/AP workflows and track recovered value as a procurement KPI.) Tj ET
+0.122 0.161 0.200 rg BT /F2 12 Tf 42 274 Td (Important Assumption) Tj ET
+0.090 0.255 0.184 rg 42 269 128 1 re f
+0.122 0.161 0.200 rg BT /F1 8 Tf 54 258 Td (Note: This portfolio prototype uses mock invoices, proxy locations, and simulated market-index) Tj ET
+0.122 0.161 0.200 rg BT /F1 8 Tf 54 246 Td (baselines. It does not represent GP internal contracts, actual suppliers, actual prices, or) Tj ET
+0.122 0.161 0.200 rg BT /F1 8 Tf 54 234 Td (confidential operational data.) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3978
+%%EOF

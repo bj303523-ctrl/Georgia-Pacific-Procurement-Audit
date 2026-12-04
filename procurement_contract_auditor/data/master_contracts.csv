@@ -1,0 +1,8 @@
+supplier_id,supplier_name,category,item_code,item_description,contract_rate,uom,currency,effective_start,effective_end,freight_allowed,payment_terms,supplier_contact
+SUP-100,Atlas Freight Partners,Freight,FRT-LTL-001,LTL Freight - Midwest Lane,2.10,mile,USD,2025-01-01,2026-12-31,false,Net 45,billing@atlasfreight.example
+SUP-100,Atlas Freight Partners,Freight,FRT-EXP-002,Expedited Freight Surcharge,325.00,shipment,USD,2025-01-01,2026-12-31,true,Net 45,billing@atlasfreight.example
+SUP-200,Northstar Raw Materials,Raw Materials,RM-GLASS-010,Borosilicate Glass Vial Component,0.84,unit,USD,2025-01-01,2026-12-31,false,Net 60,ar@northstarmaterials.example
+SUP-200,Northstar Raw Materials,Raw Materials,RM-STOP-020,Rubber Stopper Component,0.19,unit,USD,2025-01-01,2026-12-31,false,Net 60,ar@northstarmaterials.example
+SUP-300,Precision Packaging Co.,Packaging,PKG-TRAY-100,Sterile Packaging Tray,1.45,unit,USD,2025-06-01,2026-12-31,true,Net 30,receivables@precisionpackaging.example
+SUP-400,Global Components Ltd.,Components,CMP-PUMP-500,Infusion Pump Component,18.50,unit,USD,2025-01-01,2026-06-30,false,Net 45,finance@globalcomponents.example
+SUP-500,BlueRiver Chemicals,Chemicals,CHM-SOLV-300,Validated Solvent Blend,42.00,kg,USD,2025-01-01,2026-12-31,false,Net 60,collections@blueriverchem.example

@@ -4,6 +4,10 @@
 
 An automated procurement compliance, invoice auditing, and vendor dispute-generation prototype evaluating contract adherence, financial leakage, and billing anomalies across a simulated forestry and manufacturing supply network.
 
+## Procurement Report
+
+[**Launch Live Procurement Report →**](link)
+
 ## Project Overview
 
 This project is a Python-based procurement audit and contract compliance engine built around Georgia-Pacific's forestry, timber, and mill supply chain operations. It cross-references incoming vendor invoices against master contract terms, diesel fuel surcharge matrices, moisture content thresholds, and public facility network data to detect financial leakage and automate vendor dispute resolution.
